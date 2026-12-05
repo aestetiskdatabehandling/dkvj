@@ -18,7 +18,7 @@ Artist and queer activist working with visual mediums and data.
 ---
 
 ## [BPMC](https://bpmcglitch.com) (US)
-Maker of hardware for glitched video.
+Maker of hardware for glitched analog video.
 
 ---
 

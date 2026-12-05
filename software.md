@@ -2,6 +2,9 @@
 
 A list of softwares used in our workshop + recommendations and tips on other software relevant for digital art.
 
+This list prioritises software that is available to all users. This could be by being cross-platform, being free to download, free to use,  free from creating accounts etc. This is not always a possibility, and some of the best tools come at a price worth paying for, also for beginners.
+*If you wonder why none of Adobe's software is featured, it is because I do not consider their tools to be worth what they're asking.*
+
 ## 2D Animation
 
 ### [Friction](https://friction.graphics) *Ole-André Rodlie*
@@ -15,11 +18,12 @@ A list of softwares used in our workshop + recommendations and tips on other sof
 
 *free software, animation, motion graphics*
 
-2D animation software, a contender for Adobe's After Effects. **Requires a Canva account.**
+2D animation software, a contender for Adobe's After Effects. **Requires signing up an account.**
 
 ---
 
 ## Video playback
+
 
 ### [Avenue](https://resolume.com/download) *// Resolume*
 *paid software, MacOS/Windows, video playback, video effects, audio playback* <br>
@@ -37,10 +41,28 @@ The gold standard for VJing, due to it's active development, crossplatform statu
 
 ---
 
+### [Ghost Arcade Pro](https://github.com/riskcapital/ghost-arcade-releases) // Risk Capital
+*open source, Linux/MacOS/Windows, video playback, video effects, audio playback*
+
+Very capable free alternative to Resolume. Plays back videos, ISF shaders, external sources and everything you would expect from a VJ application. Also sports some very interesting features like a 3D stage and projector simulation, and the ability to run P5.js files.
+
+The app is stable, but feels unoptimized still and needs more development to fully contend with the professional tools.
+
+---
+
+### [Ghost Arcade Studio](https://ghostarcade.live) // Risk Capital
+*open source, Linux/MacOS/Windows, video playback, video effects, audio playback*
+
+Ghost Arcade with fewer features, capable of running on lower end systems.
+
+---
+
+
 ### [HeavyM](https://heavym.net/) // HeavyM
 *paid software, MacOS/Windows, projection mapping*
 
 Selftitled "easiest" projection mapping software. Easy to use, quite capable, but lacks some of the advanced features present in MadMapper.
+****
 
 ---
 
@@ -55,6 +77,7 @@ An impressive emulator of analog visual synthesis, with cables and a fixed aspec
 *paid software, MacOS/Windows, projection mapping, video playback, audio playback, shader playback, DMX*
 
 The gold standard in projection mapping software.
+**Trial requires e-mail for download, which can be bypassed using a temporary e-mail account. Paid version requires signing up an account.**
 
 >**DKVJ Weapon of Choice** for projection mapping and installations
 
@@ -117,21 +140,6 @@ Resolve is BlackmagicDesigns colorgrading software turned full linear editing su
 *open source software, MacOS/Linux/Windows, video editing* <br>
 
 Full video editing suite, more advanced and stable than other open source competitors.
-
----
-
-## Plugins
-
-### [Stoatworks Labs](https://stoatworks-labs.com/software/) // Stoatworks
-*FFGL, MacOS, Windows*
-
-Free plugins, especially FFGL effects and generators, for Resolume.
-Install: Download and unpack the zip archive for your platform. Put the file (.dll or .bundle) in ```/Documents/Resolume Arena/Extra Effects``` and reopen Arena.
-
-**Recommendations:**
-[Luma Keyer](https://stoatworks-labs.com/software/resolume-luma-keyer/) for Resolume<br>
-
-
 
 ---
 
@@ -243,15 +251,24 @@ VVVV (or 4V) is a node-based programming environment, like TouchDesigner.
 
 ### [PureData](https://puredata.info) *// Miller Puckette*
 *open-source software, MacOS/Linux/Windows, node-based programming*
-
+  
 Programming environment meant for audio, visuals available through [external libraries]((https://github.com/MikeMorenoDSP/awesome-puredata)).
+
+---
+
+### [TixL](https://tixl.app) // Thomas Mann
+*open-source software, Windows, node-based programming*
+
+Formerly released as Tooll. Node-based programming environment.
+
+**Developer has stated that version 4.4 will be launched as cross-platform**
 
 ---
 
 ### [TouchDesigner](https://derivative.ca) *// Derivative*
 *paid software, programming*
 
-Node-based programming environment. Works in the free version, restricted to 1 CPU core and max resolution of 1280x1280.
+Node-based programming environment. Works in the free version, restricted to 1 CPU core and max resolution of 1280x1280. **Requires signing up an account at Derivative.**
 
 >**DKVJ Weapon of Choice** for node-based programming of visuals.
 
@@ -263,6 +280,18 @@ Node-based programming environment. Works in the free version, restricted to 1 C
 Wire is the engine behind Arena/Avenues effects and generative sources. It is a full node-based programming environment that can run stand-alone or make and edit effects and generators for use in Arena/Avenue.
 
 ---
+
+## Plugins
+
+### [Stoatworks Labs](https://stoatworks-labs.com/software/) // Stoatworks
+*FFGL, MacOS, Windows*
+
+Free plugins, especially FFGL effects and generators, for Resolume.
+Install: Download and unpack the zip archive for your platform. Put the file (.dll or .bundle) in ```/Documents/Resolume Arena/Extra Effects``` and reopen Arena.
+
+**Recommendations:**
+[Luma Keyer](https://stoatworks-labs.com/software/resolume-luma-keyer/) for Resolume<br>
+
 
 ## Text-based Programming
 
@@ -312,15 +341,29 @@ Text-based video synth in the browser.
 
 ### [SketchUp Make 2017](https://archive.org/details/sketchup-make-2017) *// Last/Google/Trimble*
 
-*3D modelling*
+*3D modelling, free software*
 
 SketchUp is a 3D modelling tool made for simple and easy use for makers. The software allows for quickly sketching and measuring rooms and stage elements.
 
-SketchUp was made by a software company called Last in 1999, then purchased by Google in 2006, then sold of to Trimble in 2012. Trimble then continued the software as a web-based app. The last functioning offline version is SketchUp Make 2017. While the core functions work, it can no longer access the popular built-in online model database.
+SketchUp was made by a software company called Last in 1999, then purchased by Google in 2006, then sold of to Trimble in 2012. Trimble continues SketchUp as paid SaaS. **The latest free functioning offline version is SketchUp Make 2017**. While the core functions work, it can no longer access the popular built-in online model database.
 
 ---
 
 ## Various
+
+### [Caffeine (for Windows)](https://zhornsoftware.co.uk/caffeine/) *// Zhorn Software*
+*free software, Windows*
+
+Small utility for keeping your PC awake, without manually changing the settings.
+
+---
+
+### [Caffeine (for Mac)](https://www.caffeine-app.net) *// domzilla/IntelliScape*
+*open source software, MacOS*
+
+Small utility for keeping your Mac awake, without manually changing the settings.
+
+--- 
 
 ### [Chataigne](https://github.com/benkuper/Chataigne)
 *open source software, MacOS/Windows/Linux, show control*
